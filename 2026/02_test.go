@@ -50,7 +50,7 @@ func Test02(t *testing.T) {
 				}
 				got := solve02(tt.input, i == 1)
 				if got != want {
-					t.Errorf("got %v; wanted %v", got, want)
+					t.Errorf("part %d: got %v; wanted %v", i+1, got, want)
 				}
 			}
 		})
